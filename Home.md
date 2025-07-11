@@ -1,7 +1,7 @@
 TAREFAS
 P0
 - completar UT no svc-teste
-- fazer GH actions que executa UT
+- PATCH tratores
 - criar tabelas no POST de prefeitura
 - incluir validacao de JWT token nas APIs
 
