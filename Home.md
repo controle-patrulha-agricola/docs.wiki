@@ -8,6 +8,7 @@ P0
 - UT para campo vazio
 - Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). 
 - UT para patch com tamanho max
+- Não usar "map[string]interface{}" no listar tratores para evitar ordem aleatora campos json. (GET tratores ta ok)
 
 P1
 - logs com context do GIN. 
