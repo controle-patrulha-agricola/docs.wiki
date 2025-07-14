@@ -15,6 +15,7 @@ P1
 - todo debugID retornado na API deve aparecer no log
 - migrar para svc-tratores
 - incluir validacao de JWT token nas APIs
+- resolver o relacionamento tabelas tratores x gps. tem FK ? cascade delete ? 
 
 P2
 - incluir autorizacao de JWT token nas APIs
