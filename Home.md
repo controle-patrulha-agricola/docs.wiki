@@ -1,7 +1,8 @@
 TAREFAS
 
 P0
-- FT para o generation. 
+- Patch precisa alterar updatedAT e generation
+- FT para o generation e updatedAT. 
 - FT para listar tratores
 
 P1
