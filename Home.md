@@ -4,6 +4,10 @@ P0
 - Patch precisa alterar updatedAT e generation
 - FT para o generation e updatedAT. 
 - FT para listar tratores
+- melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. 
+- UT para campo vazio
+- Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). 
+- UT para patch com tamanho max
 
 P1
 - logs com context do GIN. 
