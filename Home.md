@@ -10,6 +10,7 @@ P0
 
 P1
 - colocar DB constraing garantir que "id" seja unique
+- melhorar o "id", evitar os pulos de 2 em 2
 - logs com context do GIN. 
 - user log com Info, Debug e Error(). Zerolog ou github.com/sirupsen/logrus
 - todo debugID retornado na API deve aparecer no log
