@@ -2,7 +2,7 @@ TAREFAS
 
 P0
 - Patch precisa alterar updatedAT e generation. FT
-- FT para listar tratores
+- incluir "total" e "count" em listar tratores. FT
 - melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. UT
 - Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). UT
 - Não usar "map[string]interface{}" no listar tratores para evitar ordem aleatora campos json (GET tratores ta ok)
