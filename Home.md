@@ -6,6 +6,7 @@ P0
 - melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. UT
 - Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). UT
 - Não usar "map[string]interface{}" no listar tratores para evitar ordem aleatora campos json (GET tratores ta ok)
+- resolver o relacionamento tabelas tratores x gps. tem FK ? cascade delete ?. FT
 
 P1
 - colocar DB constraing garantir que "id" seja unique
@@ -15,7 +16,7 @@ P1
 - todo debugID retornado na API deve aparecer no log
 - migrar para svc-tratores
 - incluir validacao de JWT token nas APIs
-- resolver o relacionamento tabelas tratores x gps. tem FK ? cascade delete ? 
+-  
 
 P2
 - incluir autorizacao de JWT token nas APIs
