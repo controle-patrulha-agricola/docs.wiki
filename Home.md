@@ -9,6 +9,7 @@ P0
 - Não usar "map[string]interface{}" no listar tratores para evitar ordem aleatora campos json (GET tratores ta ok)
 
 P1
+- colocar DB constraing garantir que "id" seja unique
 - logs com context do GIN. 
 - user log com Info, Debug e Error(). Zerolog ou github.com/sirupsen/logrus
 - todo debugID retornado na API deve aparecer no log
