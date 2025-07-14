@@ -1,12 +1,8 @@
 TAREFAS
 
 P0
-- Erro ao fazer scan: , corrigir UT
-- completar Handler h1 h2 h3 h4. 
-- unificar ler Trator unico
-- criar tabelas do banco ao abrir DB, se nao existirem. 
-
-- completar UT no svc-teste
+- FT para o generation. 
+- FT para listar tratores
 
 P1
 - incluir validacao de JWT token nas APIs
@@ -17,6 +13,11 @@ P2
 - incluir autorizacao de JWT token nas APIs
 
 DONE: 
+- Erro ao fazer scan: , corrigir UT
+- completar Handler h1 h2 h3 h4. 
+- unificar ler Trator unico
+- criar tabelas do banco ao abrir DB, se nao existirem. 
+- completar UT no svc-teste
 - PATCH tratores
 
 ===================
