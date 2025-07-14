@@ -1,10 +1,15 @@
 TAREFAS
+
 P0
+- Erro ao fazer scan: , corrigir UT
+- completar Handler h1 h2 h3 h4. 
+- unificar ler Trator unico
+- criar tabelas do banco ao abrir DB, se nao existirem. 
+
 - completar UT no svc-teste
-- criar tabelas no POST de prefeitura
-- incluir validacao de JWT token nas APIs
 
 P1
+- incluir validacao de JWT token nas APIs
 - user log com Info, Debug e Error(). Zerolog ou github.com/sirupsen/logrus
 - migrar para svc-tratores
 
