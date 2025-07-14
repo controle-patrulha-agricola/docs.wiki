@@ -1,6 +1,7 @@
 TAREFAS
 
 P0
+- misterio no "id": pelo curl pula de 2 em 2. pelo TestFT006_PostGetAndVerify pula de 1 em 1. Pq ??? FT
 - Patch precisa alterar updatedAT e generation. FT
 - incluir "total" e "count" em listar tratores. FT
 - melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. UT
