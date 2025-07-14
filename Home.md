@@ -1,8 +1,7 @@
 TAREFAS
 
 P0
-- Patch precisa alterar updatedAT e generation
-- FT para o generation e updatedAT. 
+- Patch precisa alterar updatedAT e generation. FT
 - FT para listar tratores
 - melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. UT
 - Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). UT
