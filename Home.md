@@ -6,9 +6,11 @@ P0
 - FT para listar tratores
 
 P1
-- incluir validacao de JWT token nas APIs
+- logs com context do GIN. 
 - user log com Info, Debug e Error(). Zerolog ou github.com/sirupsen/logrus
+- todo debugID retornado na API deve aparecer no log
 - migrar para svc-tratores
+- incluir validacao de JWT token nas APIs
 
 P2
 - incluir autorizacao de JWT token nas APIs
