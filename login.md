@@ -1,8 +1,8 @@
 # Fluxo de Login
 ### Dia 0 (preparação): 
-- Lorenzo pergunta o email e username do primeiro funcionario da nova prefeitura: "Tom" no "Sertão Santana"
-- suporte colmeia (Lorenzo) cria uma nova prefeitura para a cidade "Sertão"
-  - quando cria a prefeitura, colmeia ja cria um funcionario temporatio "admin" ***COLMEIA
+- suporte colmeia (Lorenzo) pergunta o email e username do primeiro funcionario da nova prefeitura: "Tom" no "Sertão Santana"
+- Lorenzo cria uma nova prefeitura para a cidade "Sertão"
+  - quando cria a prefeitura, BE (backend) colmeia ja cria um funcionario temporatio "admin" ***COLMEIA
   - username "admin" email fake role "admin" com password "admin" conhecida
 - Lorenzo loga no sistema como "admin" "admin" na prefeitura "barra" ***COLMEIA API
 - Lorenzo adiciona um novo funcionario com email e username informados por Tom
@@ -31,11 +31,6 @@ Dia 1+ (liberado):
   - Frontend
     - browser armazena o cookie e o utiliza nas proximas chamadas de API
 - Tom esta logado e consegue navegar nas paginas do sistema (para sua prefeitura apenas) 
-- funcionario tem email de verificação email (email pessoal ou da prefeitura) 
-- funcionario deve clicar e informar sua senha colmeia/resetsenha
-- funcionario entra na pagina de login do sistema colmeia/login e informa username e senha
-- somente funcionarios podem logar. 
-
 
 
 Duvidas
