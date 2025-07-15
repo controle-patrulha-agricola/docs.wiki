@@ -15,7 +15,7 @@ observações:
 - somente funcionarios podem logar. 
 - colmeia garante que pelo meno 1 admin exista em cada prefeitura
 
-Dia 1+ (liberado): 
+## Dia 1+ (liberado): 
 - funcionario Tom acessa seu email de verificação e clica no link
   - abre uma pagina de welcome do colmeia (welcome ≠ resetPassword)  *** COLMEIA
   - Tom digita senha particular (somente Tom tem acesso, colmeia armazena salt + hash da senha)
@@ -42,3 +42,4 @@ Duvidas
 
 TODO: 
 status - email verificado no usuario
+dominio no POST /prefeituras {   "nome": "Sertão Santana",   "dominio": "sertao.colmeia.com" }
