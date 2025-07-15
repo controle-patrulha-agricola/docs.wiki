@@ -2,8 +2,7 @@ TAREFAS
 
 P0
 
-- resolver o relacionamento tabelas tratores x gps. tem FK ? cascade delete ?. FT
-- Patch precisa alterar updatedAT e generation. FT
+
 
 
 P0
@@ -24,6 +23,8 @@ P2
 - incluir autorizacao de JWT token nas APIs
 
 DONE: 
+- resolver o relacionamento tabelas tratores x gps. tem FK ? cascade delete ?. FT
+- Patch precisa alterar updatedAT e generation. FT
 - incluir "total" e "count" em listar tratores. FT
 - misterio no "id": pelo curl pula de 2 em 2. pelo TestFT006_PostGetAndVerify pula de 1 em 1. Pq ??? FT
 - colocar DB constraing garantir que "id" seja unique
