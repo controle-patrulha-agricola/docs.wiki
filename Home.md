@@ -1,10 +1,7 @@
 TAREFAS
 
 P0
-- incluir "total" e "count" em listar tratores. FT
-- misterio no "id": pelo curl pula de 2 em 2. pelo TestFT006_PostGetAndVerify pula de 1 em 1. Pq ??? FT
-- colocar DB constraing garantir que "id" seja unique
-- melhorar o "id", evitar os pulos de 2 em 2
+
 - resolver o relacionamento tabelas tratores x gps. tem FK ? cascade delete ?. FT
 - Patch precisa alterar updatedAT e generation. FT
 
@@ -27,6 +24,10 @@ P2
 - incluir autorizacao de JWT token nas APIs
 
 DONE: 
+- incluir "total" e "count" em listar tratores. FT
+- misterio no "id": pelo curl pula de 2 em 2. pelo TestFT006_PostGetAndVerify pula de 1 em 1. Pq ??? FT
+- colocar DB constraing garantir que "id" seja unique
+- melhorar o "id", evitar os pulos de 2 em 2
 - Erro ao fazer scan: , corrigir UT
 - completar Handler h1 h2 h3 h4. 
 - unificar ler Trator unico
