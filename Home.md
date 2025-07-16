@@ -3,6 +3,7 @@ TAREFAS
 
 P0
 - inserir trator com GPS invalido deve retornar 400 e nao 500. Melhorar resposta explicando o problema que gerou o 400.
+- itens vazios deve ser uma lista vazia [] em vez de null. curl localhost:8080/cadastros/v1/tratores {"total":0,"count":0,"items":null}
 - melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. UT
 - Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). UT
 - Não usar "map[string]interface{}" no listar tratores para evitar ordem aleatora campos json (GET tratores ta ok)
