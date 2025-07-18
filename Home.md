@@ -24,6 +24,7 @@ P0: multi-prefeitura
   - sugestao é user um pool de conexoes sql.DB 
   - por exemplo map[string prefeitura]*sql.DB
   - veja https://chatgpt.com/share/687a742f-65b4-8013-bc3a-65e23309a50a ver itens 1..6 no final da conversa
+  - veja https://github.com/controle-patrulha-agricola/svc-teste/pull/3/files
   - deixar uma prefeitura default caso nao tenha token (para nao quebrar UTs e FTs de hoje)
 
 P0
