@@ -9,11 +9,12 @@ P1
 - user log com Info, Debug e Error(). usar a) Zerolog ou b) github.com/sirupsen/logrus
 - todo debugID retornado na API deve aparecer no log
 - o nome do serviço tambem deve estar no log (porque iremos ler uma unica pagina de logs saidas de todos os serviços)
+- incluir validacao de JWT token nas APIs
+- incluir autorizacao de JWT token nas APIs
 
 P2
 - migrar para svc-tratores
-- incluir validacao de JWT token nas APIs
-- incluir autorizacao de JWT token nas APIs
+
 
 DONE: 
 - inserir trator com GPS invalido deve retornar 400 e nao 500. Melhorar resposta explicando o problema que gerou o 400 (TestFT01_PostTratoresComGPSInvalido deve passar).
