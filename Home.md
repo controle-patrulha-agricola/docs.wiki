@@ -27,7 +27,20 @@ P0: multi-prefeitura
   - veja https://github.com/controle-patrulha-agricola/svc-teste/pull/3/files
   - deixar uma prefeitura default caso nao tenha token (para nao quebrar UTs e FTs de hoje)
 
-P0
+P0 Lovavle: 
+1) pequena foto ou icone de cada trator. faltando "marca" e "ID"
+2) em terras use "apelido" em vez de "nome"
+3) inclua "criado em" e "atualizado em" nos agricultores, terras, motoristas, tratores, ferramentas e gps. em funcionarios ja tinha esta ok. 
+4) GPS, trocar "numero" por "nome". incluir "ID"
+
+api: 
+deixar so nome em funcionario. remover lastName. renomear firstName
+- idem para agricultor
+- agricultor: renomear address para endereço, incluir status. (ativo, ...)
+- motoristas: incluir cnh, categoria e status
+- ferramentas: trocar descricao por nome. incluir tipo, modelo, Nserie e status
+- gps: trocar descricao por nome. incluir modelo, IMEI e status
+
 
 
 P1
