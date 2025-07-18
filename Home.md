@@ -30,6 +30,7 @@ P0
 
 
 P1
+- melhoria: codigo de validação (campos required e texto) esta duplicado em post e patch. refactoring para unificar
 - logs com context do GIN. 
 - user log com Info, Debug e Error(). usar a) Zerolog ou b) github.com/sirupsen/logrus
 - todo debugID retornado na API deve aparecer no log
