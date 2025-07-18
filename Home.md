@@ -5,13 +5,13 @@ P0
 
 
 P1
-- incluir validacao de JWT token nas APIs
 - logs com context do GIN. 
 - user log com Info, Debug e Error(). usar a) Zerolog ou b) github.com/sirupsen/logrus
 - todo debugID retornado na API deve aparecer no log
 - o nome do serviço tambem deve estar no log (porque iremos ler uma unica pagina de logs saidas de todos os serviços)
 
 P2
+- incluir validacao de JWT token nas APIs
 - incluir autorizacao de JWT token nas APIs
 - migrar para svc-tratores
 
