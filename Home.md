@@ -10,9 +10,9 @@ P1
 - todo debugID retornado na API deve aparecer no log
 - o nome do serviço tambem deve estar no log (porque iremos ler uma unica pagina de logs saidas de todos os serviços)
 - incluir validacao de JWT token nas APIs
-- incluir autorizacao de JWT token nas APIs
 
 P2
+- incluir autorizacao de JWT token nas APIs
 - migrar para svc-tratores
 
 
