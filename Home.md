@@ -1,6 +1,31 @@
 TAREFAS
 
 
+P0: fazer funcao para gerar um JWT token em lib-token
+  - só gera o token, não usa ainda. https://pt.wikipedia.org/wiki/JSON_Web_Token
+  - parametros: prefeiturauuid e username
+  - token gerado com os claims "colmeia_prefeitura_id" e "colmeia_token_type" (e "sub" que é padrão do jwt)
+  - testar raw token gerado no site jwt.io, tem que aparecer os claims la
+  - fazer UT para testar token gerado com ParseToken() ja existente
+  - no futuro adicionar garantias para 1) somente usuarios autorizados emitam tokens, 2) somente para prefeituras existentes
+
+P0: colmeia visualiza bearer JWT token em todos os handlers
+  - inicialmente opcional
+  - valida token em middleware se informado no header
+  - usar ParseToken() de lib-token que recebe um []byte JWT e retorna um struct Token com prefeituraUUID
+  - imprime prefeitura_uuid so para depurar
+  - fazer postman passando jwt
+
+P0: multi-prefeitura
+  - nome do banco é o nome ou uuid da prefeitura (não mais banco fixo)
+  - em vez de openDB unico no inicio do serviço, vai precisar openDB conforme a prefeitura
+  - então openDB volta para os handlers ... (é refactoring não fique bravo !)
+  - e ainda precisa considerar sqlMock 
+  - sugestao é user um pool de conexoes sql.DB 
+  - por exemplo map[string prefeitura]*sql.DB
+  - veja https://chatgpt.com/share/687a742f-65b4-8013-bc3a-65e23309a50a ver itens 1..6 no final da conversa
+  - deixar uma prefeitura default caso nao tenha token (para nao quebrar UTs e FTs de hoje)
+
 P0
 
 
