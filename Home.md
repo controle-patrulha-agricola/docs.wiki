@@ -2,19 +2,13 @@ TAREFAS
 
 
 P0
-- inserir trator com GPS invalido deve retornar 400 e nao 500. Melhorar resposta explicando o problema que gerou o 400 (TestFT01_PostTratoresComGPSInvalido deve passar).
-- itens vazios deve ser uma lista vazia [] em vez de null. curl localhost:8080/cadastros/v1/tratores {"total":0,"count":0,"items":null} TestFT03_ListarTratores_ItemsVazioDeveSerLista
-- novo TestFT03_GetUnicoTratorNaoEncontrado esta falhando com unknown
-- melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. UT
-- Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). UT
-- Não usar "map[string]interface{}" no listar tratores para evitar ordem aleatora campos json (GET tratores ta ok)
 
 
 P1
 - logs com context do GIN. 
 - user log com Info, Debug e Error(). Zerolog ou github.com/sirupsen/logrus
 - todo debugID retornado na API deve aparecer no log
--  
+- o nome do serviço tambem deve estar no log (porque iremos ler uma unica pagina de logs saidas de todos os serviços)
 
 P2
 - migrar para svc-tratores
@@ -22,6 +16,13 @@ P2
 - incluir autorizacao de JWT token nas APIs
 
 DONE: 
+- inserir trator com GPS invalido deve retornar 400 e nao 500. Melhorar resposta explicando o problema que gerou o 400 (TestFT01_PostTratoresComGPSInvalido deve passar).
+- itens vazios deve ser uma lista vazia [] em vez de null. curl localhost:8080/cadastros/v1/tratores {"total":0,"count":0,"items":null} TestFT03_ListarTratores_ItemsVazioDeveSerLista
+- novo TestFT03_GetUnicoTratorNaoEncontrado esta falhando com unknown
+- melhorar mensagem "erro campo required vazio", dizer qual campo esta faltando. UT
+- Patch nao pode aceitar campos com tamanho alem do definido na spec (== POST). UT
+- Não usar "map[string]interface{}" no listar tratores para evitar ordem aleatora campos json (tava ok, so usava nos testes)
+
 - resolver o relacionamento tabelas tratores x gps. tem FK ? cascade delete ?. FT
 - Patch precisa alterar updatedAT e generation. FT
 - incluir "total" e "count" em listar tratores. FT
