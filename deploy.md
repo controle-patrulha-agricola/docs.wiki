@@ -22,7 +22,9 @@
   - 'docker login -u <username>'
   - docker info | grep Username (pra ver se logado)
 - docker search postgres
-- *** docker tag imagem-svc-trator joaquimeulalio/imagem-svc-trator:old
+- *** docker tag  imagem-svc-trator  joaquimeulalio/imagem-svc-trator:old
+  - Isso é necessário para enviar ao Docker Hub, pois ele exige que as imagens tenham o formato:
+  - `dockerhub-username` / `nome-da-imagem` : `tag`
 - *** docker push joaquimeulalio/imagem-svc-trator:old
 
 
