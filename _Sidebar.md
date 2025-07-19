@@ -3,7 +3,7 @@ colmeia sidebar
 ## 📚 Índice
 
 - [Introdução](Home)
-- [MVP TODO](MVP TODO)
+- [MVP](MVP-TODO)
 
 - [Login](https://github.com/controle-patrulha-agricola/docs/wiki/login)
 - [Cadastro](cadastro)
