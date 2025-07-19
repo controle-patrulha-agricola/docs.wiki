@@ -1,5 +1,19 @@
 ## 📚 Como gerar uma docker image do svc-tratores ? 
+- cd ./svc-teste/colmeia
+- docker build -t imagem-svc-trator .
 
+==========================================================
+## 📚 janelas: 
+1) `cd svc-teste/colmeia; go run .`  
+2) general  
+3)  
+  1.1) `watch docker ps`  
+  1.2) `watch docker ps -a`  
+  2.1) `watch -n 1 'netstat -tupan | egrep "5432|8081"'`  
+  2.2) `watch docker volume ls`  
+4)  
+  1.1) `watch docker images`  
+  1.2) general
 
 ## 📚 docker hub
 - https://hub.docker.com/
