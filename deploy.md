@@ -15,6 +15,32 @@
 - docker run --name postgres-colmeianew   -e POSTGRES_USER=colmeianew   -e POSTGRES_PASSWORD=1234   -e POSTGRES_DB=teste   -p 5432:5432   -d postgres:15
 
 
+## 📚 AWS
+- Download default key
+  - LightsailDefaultKey-us-east-1.pem
+  - mover para VM linux
+	
+- vm : mv ~/Downloads/LightsailDefaultKey-us-east-1.pem ~/.ssh/lightsail.pem
+- vm : chmod 600 ~/.ssh/lightsail.pem
+- vm : ssh -i ~/.ssh/lightsail.pem ubuntu@34.228.54.231
+- vm : 	Use o IP 34.228.54.231, que aparece no seu painel aws.
+
+- aws: curl -fsSL https://get.docker.com | sudo bash
+- aws: sudo usermod -aG docker ubuntu
+- aws: sudo apt update && sudo apt install docker-compose-plugin -y
+- aws: docker version
+- aws: docker compose version
+- aws: mkdir -p ~/colmeia
+- aws: cd ~/colmeia
+- vm : scp -i ~/.ssh/lightsail.pem docker-compose.yml ubuntu@34.228.54.231:~/colmeia/
+- aws: ll ~/colmeia (ver se docker-compose.yml chegou la!)
+- aws: sudo apt install net-tools
+- aws: sudo apt install jq
+- aws: watch -n 1 'netstat -tupan | egrep "5432|8081"'
+  - ubuntu@ip-172-26-2-145:~/colmeia$ export PGHOST="postgres-colmeianew"
+  - ubuntu@ip-172-26-2-145:~/colmeia$ echo $PGHOST
+- aws: docker compose up -D
+
 
 ==========================================================
 ## 📚 janelas: 
