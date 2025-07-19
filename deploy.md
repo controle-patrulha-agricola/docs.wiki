@@ -7,7 +7,7 @@
 -
 - docker tag imagem-svc-trator joaquimeulalio/imagem-svc-trator:v0.0.3
 - docker push joaquimeulalio/imagem-svc-trator:v0.0.3 
-  - obs: tem que estar logado no dockerhum como joaquimeulalio
+  - obs: tem que estar logado no dockerhub como joaquimeulalio
 
 
 ## 📚 SEM DOCKER-COMPOSE
