@@ -3,7 +3,8 @@
 - docker build -t imagem-svc-trator .
 - docker images
 - docker tag imagem-svc-trator joaquimeulalio/imagem-svc-trator:v0.0.2
-- docker push joaquimeulalio/imagem-svc-trator:old (tem que estar logado no dockerhum como joaquimeulalio)
+- docker push joaquimeulalio/imagem-svc-trator:v0.0.2 
+  - obs: tem que estar logado no dockerhum como joaquimeulalio
 
 ==========================================================
 ## 📚 janelas: 
