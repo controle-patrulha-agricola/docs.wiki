@@ -9,6 +9,13 @@
 - docker push joaquimeulalio/imagem-svc-trator:v0.0.2 
   - obs: tem que estar logado no dockerhum como joaquimeulalio
 
+
+## 📚 SEM DOCKER-COMPOSE
+- docker rm postgres-colmeianew
+- docker run --name postgres-colmeianew   -e POSTGRES_USER=colmeianew   -e POSTGRES_PASSWORD=1234   -e POSTGRES_DB=teste   -p 5432:5432   -d postgres:15
+
+
+
 ==========================================================
 ## 📚 janelas: 
 1) `cd svc-teste/colmeia; go run .`  
